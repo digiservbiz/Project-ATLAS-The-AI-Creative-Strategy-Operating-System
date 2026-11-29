@@ -1,7 +1,14 @@
 # ATLAS Delivery Status
 
-Last updated: 2026-10-31
+Last updated: 2026-11-29
 Branch: `dev`
+
+
+## Development handoff
+
+- Added [`docs/AI_AGENT_HANDOFF.md`](./AI_AGENT_HANDOFF.md) for transferring implementation to another AI coding agent. It records the mission, working rules, implemented capabilities, known limitations, verification requirements, and prioritized next phases.
+- Handoff commit: `325560e0af34d91fd008a5de32109386cc4dac88`.
+- The status below remains the last verified project assessment; adding the handoff document does not mean tests or CI have been run.
 
 ## Current estimate
 
